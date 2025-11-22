@@ -1,0 +1,26 @@
+/* Footer Container */
+.footer {
+  background: #4c4d4e;          /* Light clean background */
+  padding: 20px 0;              /* Vertical padding */
+  text-align: center;           /* Center text */
+  border-top: 1px solid #e5e7eb; /* Light upper border */
+  position: relative;           /* Good for layouts */
+  bottom: 0;
+  width: 100%;
+}
+
+/* Footer Text */
+.footer-text {
+  color: #fafafb;               /* Gray-700 */
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+/* Small screen styling */
+@media (max-width: 600px) {
+  .footer-text {
+    font-size: 14px;
+  }
+}
